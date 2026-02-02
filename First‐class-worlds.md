@@ -1,6 +1,6 @@
 Wirewright explores the idea of having entire *worlds* as first-class objects. With Wirewright, you can create worlds, and pass them around. You can then build higher-order worlds from a bunch of smaller worlds, each acting as an agent. You can have worlds creating and populating worlds. You can have worlds interacting with other worlds through something Wirewright calls *entanglement*. 
 
-Wirewright gives you instruments to describe and work with *worlds*. Wirewright itself is a *symbolic physics engine*: this is the most general name I could come up for something that is above worlds (realities) themselves.
+Wirewright gives you instruments to describe and work with *worlds*. Wirewright itself is a *symbolic physics environment*: this is the most general name I could come up for something that is above worlds (realities) themselves.
 
 What is a world? A world is matter under law (rules).
 
