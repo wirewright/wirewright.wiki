@@ -1,3 +1,3 @@
 Welcome to the wirewright wiki!
 
-I'll dump my writing about Wirewright and the ideas related to it here, to avoid scaring people off by walls of text in the README.
+The writing here is mostly unverifiable and pseudo-scientific. Beware! I have a bad habit of veering off into monologues about the brain, consciousness, nervous systems, biology, etc., which can sometimes make me seem crazy. I hope I'm not :^)
